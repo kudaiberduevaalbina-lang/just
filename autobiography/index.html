@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Моя Автобиография | Кудайбердиева Альбина Мураталыевна</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600;700&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="cursor"></div>
+    <div class="cursor-follower"></div>
+
+    <nav class="navbar">
+        <div class="logo">К.А.М.</div>
+        <ul class="nav-links">
+            <li><a href="#home">Главная</a></li>
+            <li><a href="#about">Обо мне</a></li>
+            <li><a href="#timeline">Мой путь</a></li>
+            <li><a href="#interests">Интересы</a></li>
+            <li class="translate-wrapper"><div id="google_translate_element"></div></li>
+        </ul>
+        <div class="hamburger">
+            <div class="line1"></div>
+            <div class="line2"></div>
+            <div class="line3"></div>
+        </div>
+    </nav>
+
+    <header id="home" class="hero">
+        <div class="hero-content">
+            <h1 class="elegant-title">Привет, я<br>Кудайбердиева Альбина Мураталыевна</h1>
+            <p class="subtitle">Добро пожаловать в мою историю</p>
+            <a href="#about" class="btn">Узнать больше <i class="fas fa-arrow-down"></i></a>
+        </div>
+        <div class="hero-bg"></div>
+    </header>
+
+    <section id="about" class="about">
+        <div class="container">
+            <div class="section-title">
+                <h2>Кто я?</h2>
+                <div class="underline"></div>
+            </div>
+            <div class="about-content">
+                <div class="about-image">
+                    <div class="image-wrapper">
+                        <img src="assets/profile_elegant.png" alt="Кудайбердиева Альбина Мураталыевна" id="profile-img">
+                        <div class="image-backdrop"></div>
+                    </div>
+                </div>
+                <div class="about-text">
+                    <h3>Моя история</h3>
+                    <p>Каждый человек — это уникальная книга, страницы которой пишутся каждый день. Моя история наполнена стремлением к знаниям, творчеством и постоянным саморазвитием.</p>
+                    <p>Я люблю изучать новые технологии, создавать интересные проекты и находить нестандартные решения. Этот сайт — небольшое окно в мой мир, где я делюсь своим опытом и увлечениями.</p>
+                    
+                    <div class="stats">
+                        <div class="stat-item">
+                            <span class="stat-number" data-target="100">0</span><span>%</span>
+                            <span class="stat-text">Мотивации</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number" data-target="24">0</span><span>/7</span>
+                            <span class="stat-text">В поиске нового</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="timeline" class="timeline-section">
+        <div class="container">
+            <div class="section-title">
+                <h2>Мой путь</h2>
+                <div class="underline"></div>
+            </div>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <h3>Начало пути</h3>
+                        <span class="date">Детство</span>
+                        <p>Мои первые шаги в познании мира. Увлечение чтением, первые творческие эксперименты и формирование характера.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <h3>Школьные годы</h3>
+                        <span class="date">Образование</span>
+                        <p>Время открытий и активного участия в школьной жизни. Изучение языков, участие в олимпиадах и поиск своего призвания.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <h3>Новые горизонты</h3>
+                        <span class="date">Настоящее время</span>
+                        <p>Погружение в мир технологий и программирования. Создание собственных проектов, таких как игры и веб-сайты. Постоянное развитие навыков.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <h3>Взгляд в будущее</h3>
+                        <span class="date">Планы</span>
+                        <p>Стремление стать профессионалом в своей сфере, путешествовать, вдохновлять других и никогда не останавливаться на достигнутом.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="interests" class="interests">
+        <div class="container">
+            <div class="section-title">
+                <h2>Мои интересы</h2>
+                <div class="underline"></div>
+            </div>
+            <div class="cards">
+                <div class="card">
+                    <div class="card-icon"><i class="fas fa-code"></i></div>
+                    <h3>Программирование</h3>
+                    <p>Создание веб-сайтов, игр и приложений. Люблю превращать идеи в рабочий код.</p>
+                </div>
+                <div class="card">
+                    <div class="card-icon"><i class="fas fa-language"></i></div>
+                    <h3>Языки</h3>
+                    <p>Изучение иностранных языков расширяет границы моего мира и позволяет общаться с людьми разных культур.</p>
+                </div>
+                <div class="card">
+                    <div class="card-icon"><i class="fas fa-paint-brush"></i></div>
+                    <h3>Творчество</h3>
+                    <p>Дизайн, рисование и поиск красоты в повседневных вещах.</p>
+                </div>
+                <div class="card">
+                    <div class="card-icon"><i class="fas fa-book"></i></div>
+                    <h3>Чтение</h3>
+                    <p>Книги — мой источник вдохновения, новых знаний и захватывающих историй.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-content">
+            <h3 style="font-size: 1.8rem;">Кудайбердиева Альбина Мураталыевна</h3>
+            <p>Создано с любовью и вдохновением</p>
+            <div class="socials">
+                <a href="#"><i class="fab fa-github"></i></a>
+                <a href="#"><i class="fab fa-telegram"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Кудайбердиева Альбина Мураталыевна. Все права защищены.</p>
+        </div>
+    </footer>
+
+    <script type="text/javascript">
+        function googleTranslateElementInit() {
+            new google.translate.TranslateElement({
+                pageLanguage: 'ru', 
+                layout: google.translate.TranslateElement.InlineLayout.SIMPLE
+            }, 'google_translate_element');
+        }
+    </script>
+    <script type="text/javascript" src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+    <script src="script.js"></script>
+</body>
+</html>
